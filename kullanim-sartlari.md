@@ -1,0 +1,69 @@
+# Çözio Kullanım Şartları
+
+> Bu metin bir taslaktır ve hukuki inceleme yerine geçmez.
+>
+> Yürürlük tarihi: 5 Aralık 2026
+
+Çözio: KPSS Soru & Takip uygulamasını ("Çözio", "uygulama") kullanarak bu şartları kabul etmiş olursun.
+
+## 1. Hizmet
+
+Çözio, KPSS'ye hazırlananlar için bir çalışma takip aracıdır: konu takibi, günlük soru girişi, deneme neti ve tahmini puan, bilgi kartları ve günlük hedef.
+
+Uygulama ÖSYM ile bağlantılı değildir ve ÖSYM'nin resmî bir ürünü değildir.
+
+## 2. Hesap
+
+- Uygulamayı kullanmak için bir hesap açman gerekir. Hesabını e-posta ve şifreyle ya da Google hesabınla açabilirsin.
+- Hesabının güvenliğinden ve şifreni kimseyle paylaşmamaktan sen sorumlusun.
+- Hesabını istediğin an uygulamadan silebilirsin: **Profil › Ayarlar › Hesabı sil.**
+
+## 3. Tahmini puan ve içerik
+
+- Tahmini puan, geçmiş KPSS sınavlarının verilerine dayanan bir **tahmindir**. Gerçek sınav puanını garanti etmez ve resmî bir sonuç değildir.
+- Bilgi kartlarının ve konu listelerinin doğru olması için özen gösteririz; yine de hata olabilir. Resmî kaynaklar her zaman önceliklidir. Fark ettiğin bir hatayı [cozio.destek@gmail.com](mailto:cozio.destek@gmail.com) adresine yazabilirsin.
+- Sınav tarihleri ÖSYM'nin duyurduğu takvime göre girilir; ÖSYM bir tarihi değiştirirse uygulamadaki tarih gecikmeli güncellenebilir.
+
+## 4. Kullanım kuralları
+
+Uygulamayı kullanırken şunları yapmamayı kabul edersin:
+
+- Uygulamanın çalışmasını bozmaya, sunucularına izinsiz erişmeye veya başka kullanıcıların verisine ulaşmaya çalışmak.
+- Uygulamayı otomatik araçlarla aşırı yüklemek.
+- Uygulamanın içeriğini (bilgi kartları dahil) izinsiz kopyalayıp başka bir yerde yayınlamak veya satmak.
+
+Bu kurallara uyulmazsa hesabı askıya alabilir veya kapatabiliriz.
+
+## 5. Fikrî haklar
+
+Uygulamanın adı, tasarımı, kodu ve bilgi kartlarının içeriği üzerindeki haklar, uygulamanın geliştiricisi Hasan İŞ'e aittir. Kendi girdiğin çalışma kayıtları sana aittir.
+
+## 6. Ücret ve reklamlar
+
+Uygulama şu an ücretsizdir.
+
+**Reklamlar:** Bu bölüm ilgili özellik eklendiğinde doldurulacaktır.
+
+## 7. Hizmetin sürekliliği
+
+Uygulamayı geliştirmek için özellikleri değiştirebilir, ekleyebilir veya kaldırabiliriz. Hizmetin her an kesintisiz ve hatasız çalışacağını garanti edemeyiz. İnternet olmadığında yaptığın bazı kayıtlar bağlantı gelince gönderilir.
+
+## 8. Sorumluluğun sınırı
+
+Uygulama olduğu gibi sunulur. Yürürlükteki hukukun izin verdiği ölçüde, uygulamanın kullanımından veya kullanılamamasından doğan dolaylı zararlardan (ör. sınav sonucu) sorumlu değiliz.
+
+## 9. Gizlilik
+
+Verilerinin nasıl işlendiği [Gizlilik Politikası](gizlilik-politikasi.md) ve [KVKK Aydınlatma Metni](kvkk-aydinlatma-metni.md)'nde anlatılır.
+
+## 10. Değişiklikler
+
+Bu şartlar değişirse güncel hâli bu sayfada, yeni yürürlük tarihiyle yayınlanır. Değişiklikten sonra uygulamayı kullanmaya devam etmen yeni şartları kabul ettiğin anlamına gelir.
+
+## 11. Uygulanacak hukuk
+
+Bu şartlara Türkiye Cumhuriyeti hukuku uygulanır.
+
+## 12. İletişim
+
+[cozio.destek@gmail.com](mailto:cozio.destek@gmail.com)
