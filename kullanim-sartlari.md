@@ -2,7 +2,7 @@
 
 > Bu metin bir taslaktır ve hukuki inceleme yerine geçmez.
 >
-> Yürürlük tarihi: 5 Aralık 2026
+> Yürürlük tarihi: 13 Aralık 2026
 
 Çözio: KPSS Soru & Takip uygulamasını ("Çözio", "uygulama") kullanarak bu şartları kabul etmiş olursun.
 
@@ -42,7 +42,11 @@ Uygulamanın adı, tasarımı, kodu ve bilgi kartlarının içeriği üzerindeki
 
 Uygulama şu an ücretsizdir.
 
-**Reklamlar:** Bu bölüm ilgili özellik eklendiğinde doldurulacaktır.
+**Reklamlar:**
+
+- Uygulama reklam içerir. Reklamları Google AdMob gösterir; reklamla ilgili verilerin nasıl işlendiği [Gizlilik Politikası](gizlilik-politikasi.md) ve [KVKK Aydınlatma Metni](kvkk-aydinlatma-metni.md)'nde anlatılır.
+- Ödüllü reklamla alınan ek yeni kart hakkının parasal değeri yoktur, devredilemez, yalnız o gün o hesapta geçerlidir.
+- Reklamların her zaman hazır olacağı garanti edilmez; yüklenemeyen ya da sonuna kadar izlenmeyen reklam ek hak vermez.
 
 ## 7. Hizmetin sürekliliği
 

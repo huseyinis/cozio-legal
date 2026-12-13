@@ -2,7 +2,7 @@
 
 > Bu metin bir taslaktır ve hukuki inceleme yerine geçmez.
 >
-> Yürürlük tarihi: 5 Aralık 2026
+> Yürürlük tarihi: 13 Aralık 2026
 
 Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. maddesi uyarınca, Çözio: KPSS Soru & Takip uygulamasını ("Çözio") kullananları bilgilendirmek için hazırlanmıştır.
 
@@ -19,6 +19,7 @@ Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. ma
 | İletişim | E-posta adresi ve doğrulanmış olduğu bilgisi |
 | İşlem güvenliği | Şifrenin geri çözülemeyen özeti (hash), oturum bilgileri; giriş ve güvenlik kayıtlarında IP adresi, cihaz ve uygulama bilgisi (user agent), işlemin zamanı ve türü; hesabın oluşturulma ve son giriş zamanları |
 | Uygulama kullanımı | KPSS sınav tarihi, konu durumları, günlük soru sayıları, deneme sonuçları ve tahmini puanlar, bilgi kartı ilerlemesi, günlük hedef, fidan ve seri durumu, hatırlatma ayarı |
+| Reklam | Reklam kimliği (Android advertising ID) ve uygulama kümesi kimliği (app set ID), IP adresi ve buna dayalı kaba (şehir düzeyinde) konum, cihaz ve uygulama bilgileri, reklam etkileşimleri (gösterim, dokunma, video izleme), tanılama bilgileri; telefonda tutulan reklam tercihi (izin verildi/verilmedi ve zamanı) |
 
 Özel nitelikli kişisel veri (sağlık, din, biyometrik vb.) işlenmez.
 
@@ -29,6 +30,7 @@ Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. ma
 - İlerleme, net, tahmini puan, seri ve fidan hesaplarının yapılması.
 - Kullanıcının isteğiyle günlük hatırlatma gösterilmesi.
 - Uygulamanın güvenliğinin sağlanması ve hataların giderilmesi.
+- Uygulamanın ücretsiz sunulabilmesi için reklam gösterilmesi; izin verilirse kişiselleştirilmiş reklam gösterilmesi; reklam sıklığının sınırlanması, toplu reklam raporlaması, geçersiz trafiğin ve dolandırıcılığın önlenmesi.
 - Başvuru ve isteklerin cevaplanması.
 
 ## 4. Hukuki sebepler
@@ -36,22 +38,24 @@ Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. ma
 - **KVKK m.5/2-c:** Bir sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması (uygulamanın sunulması, hesap ve çalışma kayıtları).
 - **KVKK m.5/2-f:** Veri sorumlusunun meşru menfaati (güvenlik, hata giderme).
 - **KVKK m.5/2-ç:** Hukuki yükümlülüğün yerine getirilmesi (gerektiğinde yetkili kurumlara bilgi verilmesi).
+- **KVKK m.5/1 — açık rıza:** kişiselleştirilmiş reklam (reklam kimliğinin ilgi alanlarına göre reklam seçmek için kullanılması). Rıza, reklam onay sayfasında "İzin ver" ile verilir ve istenildiği an geri alınabilir (bölüm 10).
+- **KVKK m.5/2-f — meşru menfaat:** kişiselleştirilmemiş reklam (uygulamanın ücretsiz sunulabilmesi için giderlerinin reklamla karşılanması; sıklık sınırı, toplu reklam raporlaması, geçersiz trafiğin ve dolandırıcılığın önlenmesi).
 
 ## 5. Toplama yöntemi
 
-Veriler, uygulamaya girdiğin bilgilerden ve uygulamayı kullanırken otomatik olarak, elektronik ortamda toplanır. Google ile girişte ad, e-posta, Google hesap kimliği ve profil fotoğrafının bağlantısı Google'dan alınır. Giriş ve güvenlik kayıtlarını giriş hizmeti (Supabase) otomatik olarak tutar.
+Veriler, uygulamaya girdiğin bilgilerden ve uygulamayı kullanırken otomatik olarak, elektronik ortamda toplanır. Google ile girişte ad, e-posta, Google hesap kimliği ve profil fotoğrafının bağlantısı Google'dan alınır. Giriş ve güvenlik kayıtlarını giriş hizmeti (Supabase) otomatik olarak tutar. Reklam verileri, uygulamaya eklenen Google Mobile Ads SDK ile reklam gösterilirken otomatik olarak toplanır ve doğrudan Google'a gönderilir; veri sorumlusunun sunucularına gelmez.
 
 ## 6. Aktarım ve yurt dışına aktarım
 
 - Veriler Supabase hizmetinin AB'deki (İrlanda, `eu-west-1`) sunucularında barındırılır. Bu, KVKK m.9 kapsamında yurt dışına aktarımdır ve barındırma hizmetinin sunulması için yapılır.
 - Google ile giriş seçilirse giriş işlemi için Google ile veri alışverişi olur.
 - Hata takibi: Bu bölüm ilgili özellik eklendiğinde doldurulacaktır.
-- Reklamlar: Bu bölüm ilgili özellik eklendiğinde doldurulacaktır.
+- Reklamlar: Reklamları Google AdMob (Google) gösterir. Reklam verileri (bölüm 2) Google'a ve onun yurt dışındaki sunucularına aktarılır. **Kişiselleştirilmiş reklama izin verilse de verilmese de** Google, reklam gösterebilmek için IP adresini ve cihaz bilgilerini işler: kaba konuma göre reklam seçmek, geçersiz trafiği ve dolandırıcılığı önlemek için. İzin verilmezse reklam kimliği, kişiye özel reklam seçmek için kullanılmaz; sıklık sınırı ve toplu reklam raporları için kullanılır. İzin verilirse Google reklam kimliğini ilgi alanlarına göre reklam seçmek için de kullanabilir. Google'ın kendi işlemesi için Google'ın gizlilik politikası geçerlidir: [policies.google.com/privacy](https://policies.google.com/privacy).
 - Bunların dışında kişisel veriler üçüncü kişilere satılmaz veya aktarılmaz; yalnız kanunen yetkili kurumların talebi hâlinde paylaşılabilir.
 
 ## 7. Saklama süresi
 
-Veriler hesap açık olduğu sürece saklanır. Hesap silindiğinde sunucudaki veriler ve hesap silinir. Giriş hizmetinin güvenlik kayıtları sağlayıcının kendi saklama süresi boyunca kalabilir; e-postayla gelen silme isteği yazışması, isteğin yerine getirildiğini gösterebilmek için saklanabilir. Ayrıntılar: [Hesap silme](hesap-silme.md).
+Veriler hesap açık olduğu sürece saklanır. Google'ın reklam için işlediği verilerin saklama süresini Google belirler. Telefondaki reklam tercihi, hesabını silene ya da uygulamayı kaldırana kadar telefonda kalır. Hesap silindiğinde sunucudaki veriler ve hesap silinir. Giriş hizmetinin güvenlik kayıtları sağlayıcının kendi saklama süresi boyunca kalabilir; e-postayla gelen silme isteği yazışması, isteğin yerine getirildiğini gösterebilmek için saklanabilir. Ayrıntılar: [Hesap silme](hesap-silme.md).
 
 ## 8. KVKK m.11 kapsamındaki hakların
 
@@ -74,3 +78,21 @@ haklarına sahipsin.
 Başvurunu, hesabında kayıtlı e-posta adresinden [cozio.destek@gmail.com](mailto:cozio.destek@gmail.com) adresine yazarak yapabilirsin. Başvurunda adını, hesabındaki e-posta adresini ve isteğini açıkça belirt. Başvurular en geç 30 gün içinde ücretsiz olarak cevaplanır.
 
 Hesabını ve bütün verilerini uygulamadan kendin de silebilirsin: **Profil › Ayarlar › Hesabı sil.**
+
+## 10. Reklam onay metni
+
+Uygulama, KPSS sınav tarihi seçildikten sonra ve uygulama açılmadan önce reklamlar için aşağıdaki onay metnini gösterir. Metnin sürümü değişirse tercih yeniden sorulur. Sayfa geri tuşuyla kapatılırsa izin verilmemiş sayılır.
+
+> **Reklam tercihin**
+>
+> Çözio ücretsizdir; giderleri uygulamadaki reklamlarla karşılanır. Reklamları Google AdMob gösterir. Reklam gösterilirken reklam kimliği, IP adresi ve cihaz bilgileri gibi veriler Google'ın yurt dışındaki sunucularına aktarılır.
+>
+> **İzin verirsen** Google, telefonunun reklam kimliğini kullanarak sana ilgi alanlarına göre seçilmiş reklamlar (kişiselleştirilmiş reklam) gösterebilir.
+>
+> **İzin vermezsen** reklamlar yine gösterilir ama kişiselleştirilmez. Bu durumda reklam kimliği, sana özel reklam seçmek için kullanılmaz; sıklık sınırı (bir reklamın kaç kez gösterileceği) ve toplu reklam raporları gibi amaçlarla kullanılır.
+>
+> Bu izin isteğe bağlıdır; vermemen uygulamanın hiçbir özelliğini kısıtlamaz. Tercihini istediğin zaman **Profil › Ayarlar › Reklam** bölümünden değiştirebilirsin. Ayrıntılar: KVKK Aydınlatma Metni.
+>
+> *Onay metni sürüm 1 · 10 Aralık 2026*
+>
+> Düğmeler: **İzin ver** · **İzin verme**

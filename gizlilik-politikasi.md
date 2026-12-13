@@ -2,7 +2,7 @@
 
 > Bu metin bir taslaktır ve hukuki inceleme yerine geçmez.
 >
-> Yürürlük tarihi: 5 Aralık 2026
+> Yürürlük tarihi: 13 Aralık 2026
 
 Bu politika, Çözio: KPSS Soru & Takip uygulamasının ("Çözio", "uygulama") hangi verileri topladığını, neden kullandığını ve nerede sakladığını anlatır.
 
@@ -33,13 +33,17 @@ Giriş hizmeti, hesabını korumak ve kötüye kullanımı önlemek için giriş
 - Günlük hedefin, fidanının durumu ve serin.
 - Günlük hatırlatma ayarın (açık/kapalı ve saat).
 
+### Reklam verileri
+
+Uygulamadaki reklamları Google AdMob gösterir. Reklam gösterilirken uygulamaya eklenen Google Mobile Ads SDK şu verileri toplar ve Google'a gönderir: telefonunun reklam kimliği (Android advertising ID) ve uygulama kümesi kimliği (app set ID), IP adresin, cihaz ve uygulama bilgileri, reklamlarla etkileşimin (reklamın gösterilmesi, dokunma, video izleme) ve uygulamanın ve reklam aracının çalışmasıyla ilgili tanılama bilgileri (ör. çökme kayıtları). Bu verileri biz görmeyiz ve kendi sunucularımızda saklamayız. Ayrıntı: aşağıda "Reklamlar".
+
 ### Telefonunda kalan veriler
 
-Uygulama internetsiz de çalışabilsin diye bazı veriler telefonunda saklanır: bilgi kartlarının içeriği ve kart ilerlemen, henüz sunucuya gönderilemeyen kayıtlar ve ekranların son hâli. Kart oturumu uzunluğu ve bildirim izni sorulup sorulmadığı gibi cihaz ayarları da telefonda kalır.
+Uygulama internetsiz de çalışabilsin diye bazı veriler telefonunda saklanır: bilgi kartlarının içeriği ve kart ilerlemen, henüz sunucuya gönderilemeyen kayıtlar ve ekranların son hâli. Kart oturumu uzunluğu ve bildirim izni sorulup sorulmadığı gibi cihaz ayarları da telefonda kalır. Günlük yeni kart sayımın (hangi yeni kartlara hangi gün başladığın), reklam tercihin (kişiselleştirilmiş reklama izin verip vermediğin ve ne zaman), o günkü ek yeni kart hakların ve geçiş reklamlarının sayacı (bugün kaç kez ve en son ne zaman gösterildiği; hesap ya da kimlik bilgisi içermez, bütün telefon için tek kayıttır) de telefonunda tutulur.
 
 ### Toplamadıklarımız
 
-Konum iznini, rehberini, fotoğraflarını, mikrofonunu veya kameranı kullanmayız. Uygulamada ödeme alınmaz.
+Konum iznini, rehberini, fotoğraflarını, mikrofonunu veya kameranı kullanmayız. Konum izni istemesek de Google, reklam için IP adresinden kaba (şehir düzeyinde) konumunu tahmin edebilir. Uygulamada ödeme alınmaz.
 
 ## 3. Verileri neden kullanıyoruz
 
@@ -49,15 +53,22 @@ Konum iznini, rehberini, fotoğraflarını, mikrofonunu veya kameranı kullanmay
 - Bilgi kartlarını aralıklı tekrar düzenine göre sana sunmak.
 - İstersen günde en fazla bir yerel hatırlatma göstermek. Hatırlatma telefonunda kurulur; bunun için sunucudan bildirim göndermeyiz.
 - Hataları bulup düzeltmek ve uygulamanın güvenliğini sağlamak.
+- Uygulamanın giderlerini karşılamak için reklam göstermek (ayrıntı: aşağıda "Reklamlar").
 
-Verilerini satmayız ve reklam amacıyla profil çıkarmayız.
+Verilerini satmayız ve senin hakkında reklam profili çıkarmayız. Kişiselleştirilmiş reklama izin verirsen, ilgi alanlarına göre reklam seçmek için reklam kimliğini Google kullanır; bu Google'ın kendi işlemesidir.
 
 ## 4. Kullandığımız hizmetler
 
 - **Supabase:** veritabanı, giriş ve sunucu fonksiyonları. Veriler Supabase'in AB'deki (İrlanda, `eu-west-1`) sunucularında tutulur. Giriş ve güvenlik kayıtlarını (IP adresi, cihaz bilgisi) da Supabase'in giriş hizmeti tutar.
 - **Google ile giriş:** bu yolu seçersen Google; adını, e-posta adresini, Google hesap kimliğini ve profil fotoğrafının bağlantısını bizimle paylaşır. Google'ın kendi gizlilik politikası geçerlidir.
 - **Hata takibi:** Bu bölüm ilgili özellik eklendiğinde doldurulacaktır.
-- **Reklamlar:** Bu bölüm ilgili özellik eklendiğinde doldurulacaktır.
+- **Reklamlar (Google AdMob):** Uygulamada Google AdMob reklamları gösterilir: ekranların altında küçük bir şerit (banner), kart oturumunun özetinde Bitir'e bastığında ve bir denemeyi kaydettikten sonra tam ekran reklam (geçiş reklamı) ve yalnız sen seçersen izlediğin, karşılığında ek yeni kart hakkı veren reklam (ödüllü reklam). Kart çalışırken ve deneme girerken kendiliğinden reklam açılmaz; ödüllü reklam yalnız sen seçersen gösterilir. Google'ın "PG" (ebeveyn rehberliği) düzeyini aşan reklamlar gösterilmez.
+  - **İzin versen de vermesen de** Google, reklam gösterebilmek için IP adresini ve cihaz bilgilerini işler: kaba (şehir düzeyinde) konuma göre reklam seçmek, geçersiz trafiği ve dolandırıcılığı önlemek için. Reklam aracının topladığı veriler reklam, analiz ve dolandırıcılığı önleme amacıyla Google'a gönderilir. Yani izin vermemek, Google'a hiç veri gitmeyeceği anlamına gelmez.
+  - **İzin verirsen** Google, telefonunun reklam kimliğini kullanarak ilgi alanlarına göre seçilmiş reklamlar (kişiselleştirilmiş reklam) gösterebilir.
+  - **İzin vermezsen** reklamlar yine gösterilir ama kişiselleştirilmez: reklam kimliği sana özel reklam seçmek için kullanılmaz; sıklık sınırı (bir reklamın kaç kez gösterileceği) ve toplu reklam raporları için kullanılır. Reklam, o an baktığın uygulama ve kaba konum gibi bilgilere göre seçilir.
+  - Tercih, KPSS sınav tarihini seçtikten sonra bir kez sorulur ve isteğe bağlıdır; vermemen uygulamanın hiçbir özelliğini kısıtlamaz. Tercihini istediğin an **Profil › Ayarlar › Reklam** bölümünden değiştirebilirsin. Google gerekli gördüğünde kendi onay formu da gösterilebilir; bu durumda aynı bölümde **Gizlilik seçenekleri** satırı görünür.
+  - Telefonunun reklam kimliğini Android ayarlarından (Google › Reklamlar ya da Gizlilik › Reklamlar; telefona göre değişir) sıfırlayabilir veya silebilirsin.
+  - Google'ın verileri nasıl kullandığı: [Google Gizlilik Politikası](https://policies.google.com/privacy) ve [Google reklam teknolojileri](https://policies.google.com/technologies/ads).
 
 ## 5. Verilerin saklanması ve silinmesi
 
