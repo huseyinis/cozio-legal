@@ -2,7 +2,7 @@
 
 > Bu metin bir taslaktır ve hukuki inceleme yerine geçmez.
 >
-> Yürürlük tarihi: 13 Aralık 2026
+> Yürürlük tarihi: 14 Aralık 2026
 
 Bu politika, Çözio: KPSS Soru & Takip uygulamasının ("Çözio", "uygulama") hangi verileri topladığını, neden kullandığını ve nerede sakladığını anlatır.
 
@@ -30,6 +30,7 @@ Giriş hizmeti, hesabını korumak ve kötüye kullanımı önlemek için giriş
 - Günlük çözdüğün soru sayıları.
 - Deneme sınavı doğru/yanlış sayıların, netlerin ve tahmini puanların.
 - Bilgi kartlarındaki ilerlemen ("biliyorum / bilmiyorum" cevapların ve tekrar tarihleri).
+- Bilgi kartı çalışma özetin: her gün ve her konu için kaç yeni karta başladığın, kaçını öğrendiğin, tekrarda kaçını hatırlayıp kaçını unuttuğun ve toplam kaç cevap verdiğin. Tek tek cevapların değil, yalnız bu günlük sayılar tutulur.
 - Günlük hedefin, fidanının durumu ve serin.
 - Günlük hatırlatma ayarın (açık/kapalı ve saat).
 
@@ -39,7 +40,7 @@ Uygulamadaki reklamları Google AdMob gösterir. Reklam gösterilirken uygulamay
 
 ### Telefonunda kalan veriler
 
-Uygulama internetsiz de çalışabilsin diye bazı veriler telefonunda saklanır: bilgi kartlarının içeriği ve kart ilerlemen, henüz sunucuya gönderilemeyen kayıtlar ve ekranların son hâli. Kart oturumu uzunluğu ve bildirim izni sorulup sorulmadığı gibi cihaz ayarları da telefonda kalır. Günlük yeni kart sayımın (hangi yeni kartlara hangi gün başladığın), reklam tercihin (kişiselleştirilmiş reklama izin verip vermediğin ve ne zaman), o günkü ek yeni kart hakların ve geçiş reklamlarının sayacı (bugün kaç kez ve en son ne zaman gösterildiği; hesap ya da kimlik bilgisi içermez, bütün telefon için tek kayıttır) de telefonunda tutulur.
+Uygulama internetsiz de çalışabilsin diye bazı veriler telefonunda saklanır: bilgi kartlarının içeriği ve kart ilerlemen, henüz sunucuya gönderilemeyen kayıtlar ve ekranların son hâli. Kart oturumu uzunluğu ve bildirim izni sorulup sorulmadığı gibi cihaz ayarları da telefonda kalır. Günlük yeni kart sayımın (hangi yeni kartlara hangi gün başladığın), kart çalışma özetin (sunucuya gönderilene kadar ve sonrasında da), reklam tercihin (kişiselleştirilmiş reklama izin verip vermediğin ve ne zaman), o günkü ek yeni kart hakların ve geçiş reklamlarının sayacı (bugün kaç kez ve en son ne zaman gösterildiği; hesap ya da kimlik bilgisi içermez, bütün telefon için tek kayıttır) de telefonunda tutulur.
 
 ### Toplamadıklarımız
 
@@ -51,6 +52,7 @@ Konum iznini, rehberini, fotoğraflarını, mikrofonunu veya kameranı kullanmay
 - Çalışma kayıtlarını saklamak, telefon değiştirsen de geri getirmek.
 - İlerlemeni, netlerini, tahmini puanını, seri ve fidan durumunu göstermek.
 - Bilgi kartlarını aralıklı tekrar düzenine göre sana sunmak.
+- Kart çalışma özetinle sana ileride çalışma istatistikleri, zayıf konuların ve çalışma önerileri göstermek. Bu özet şimdilik uygulamada gösterilmez; yalnız birikir.
 - İstersen günde en fazla bir yerel hatırlatma göstermek. Hatırlatma telefonunda kurulur; bunun için sunucudan bildirim göndermeyiz.
 - Hataları bulup düzeltmek ve uygulamanın güvenliğini sağlamak.
 - Uygulamanın giderlerini karşılamak için reklam göstermek (ayrıntı: aşağıda "Reklamlar").

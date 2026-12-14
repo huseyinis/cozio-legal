@@ -2,7 +2,7 @@
 
 > Bu metin bir taslaktır ve hukuki inceleme yerine geçmez.
 >
-> Yürürlük tarihi: 13 Aralık 2026
+> Yürürlük tarihi: 14 Aralık 2026
 
 Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. maddesi uyarınca, Çözio: KPSS Soru & Takip uygulamasını ("Çözio") kullananları bilgilendirmek için hazırlanmıştır.
 
@@ -18,7 +18,7 @@ Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. ma
 | Kimlik | Ad, Google hesap kimliği ve profil fotoğrafının bağlantısı (yalnız Google ile girişte; fotoğrafın kendisi alınmaz) |
 | İletişim | E-posta adresi ve doğrulanmış olduğu bilgisi |
 | İşlem güvenliği | Şifrenin geri çözülemeyen özeti (hash), oturum bilgileri; giriş ve güvenlik kayıtlarında IP adresi, cihaz ve uygulama bilgisi (user agent), işlemin zamanı ve türü; hesabın oluşturulma ve son giriş zamanları |
-| Uygulama kullanımı | KPSS sınav tarihi, konu durumları, günlük soru sayıları, deneme sonuçları ve tahmini puanlar, bilgi kartı ilerlemesi, günlük hedef, fidan ve seri durumu, hatırlatma ayarı |
+| Uygulama kullanımı | KPSS sınav tarihi, konu durumları, günlük soru sayıları, deneme sonuçları ve tahmini puanlar, bilgi kartı ilerlemesi ve günlük kart çalışma özeti, günlük hedef, fidan ve seri durumu, hatırlatma ayarı |
 | Reklam | Reklam kimliği (Android advertising ID) ve uygulama kümesi kimliği (app set ID), IP adresi ve buna dayalı kaba (şehir düzeyinde) konum, cihaz ve uygulama bilgileri, reklam etkileşimleri (gösterim, dokunma, video izleme), tanılama bilgileri; telefonda tutulan reklam tercihi (izin verildi/verilmedi ve zamanı) |
 
 Özel nitelikli kişisel veri (sağlık, din, biyometrik vb.) işlenmez.
@@ -27,7 +27,7 @@ Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. ma
 
 - Hesabın oluşturulması ve girişin sağlanması.
 - Çalışma kayıtlarının saklanması ve farklı cihazlarda gösterilmesi.
-- İlerleme, net, tahmini puan, seri ve fidan hesaplarının yapılması.
+- İlerleme, net, tahmini puan, seri ve fidan hesaplarının yapılması; günlük kart çalışma özetinden çalışma istatistikleri ve önerileri hazırlanması.
 - Kullanıcının isteğiyle günlük hatırlatma gösterilmesi.
 - Uygulamanın güvenliğinin sağlanması ve hataların giderilmesi.
 - Uygulamanın ücretsiz sunulabilmesi için reklam gösterilmesi; izin verilirse kişiselleştirilmiş reklam gösterilmesi; reklam sıklığının sınırlanması, toplu reklam raporlaması, geçersiz trafiğin ve dolandırıcılığın önlenmesi.

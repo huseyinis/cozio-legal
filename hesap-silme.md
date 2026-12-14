@@ -2,7 +2,7 @@
 
 > Bu metin bir taslaktır ve hukuki inceleme yerine geçmez.
 >
-> Yürürlük tarihi: 13 Aralık 2026
+> Yürürlük tarihi: 14 Aralık 2026
 
 Bu sayfa, **Çözio: KPSS Soru & Takip** uygulamasındaki hesabını ve verilerini nasıl silebileceğini anlatır. Uygulamanın geliştiricisi ve veri sorumlusu: Hasan İŞ.
 
@@ -30,10 +30,11 @@ Hesap silindiğinde şunlar kalıcı olarak silinir:
 - Günlük soru kayıtların.
 - Denemelerin, netlerin ve tahmini puanların.
 - Bilgi kartı ilerlemen.
+- Bilgi kartı çalışma özetin (hangi gün hangi konuda kaç kart çalıştığın ve kaçını bildiğin).
 - Günlük hedefin, fidanın ve serin.
 - Hatırlatma ayarın.
 
-Uygulamadan sildiğinde telefonundaki kayıtlar da (kart ilerlemesi, günlük yeni kart sayımın, gönderilmeyi bekleyen kayıtlar, ekranların saklanan hâli, reklam tercihin) silinir ve kurulu hatırlatma iptal edilir.
+Uygulamadan sildiğinde telefonundaki kayıtlar da (kart ilerlemesi, kart çalışma özetin, günlük yeni kart sayımın, gönderilmeyi bekleyen kayıtlar, ekranların saklanan hâli, reklam tercihin) silinir ve kurulu hatırlatma iptal edilir.
 
 ## Saklanan veriler
 
