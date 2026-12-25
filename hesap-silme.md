@@ -1,10 +1,8 @@
 # Çözio: Hesap ve Veri Silme
 
-> Bu metin bir taslaktır ve hukuki inceleme yerine geçmez.
->
-> Yürürlük tarihi: 14 Aralık 2026
+> Yürürlük tarihi: 25 Aralık 2026
 
-Bu sayfa, **Çözio: KPSS Soru & Takip** uygulamasındaki hesabını ve verilerini nasıl silebileceğini anlatır. Uygulamanın geliştiricisi ve veri sorumlusu: Hasan İŞ.
+Bu sayfa, **Çözio: KPSS Hap Bilgi & Takip** uygulamasındaki hesabını ve verilerini nasıl silebileceğini anlatır. Uygulamanın geliştiricisi ve veri sorumlusu: Hasan İŞ.
 
 ## Uygulamadan silme
 
@@ -24,7 +22,7 @@ Hesabında kayıtlı e-posta adresinden [cozio.destek@gmail.com](mailto:cozio.de
 
 Hesap silindiğinde şunlar kalıcı olarak silinir:
 
-- Hesabın: e-posta adresin, şifre özetin, oturumların; Google ile girdiysen adın, Google hesap kimliğin ve profil fotoğrafının bağlantısı.
+- Hesabın: e-posta adresin, hesabın şifreyle açıldıysa şifre özetin, oturumların; Google ile girdiysen adın, Google hesap kimliğin ve profil fotoğrafının bağlantısı.
 - Profilin ve KPSS sınav tarihin.
 - Konu durumların.
 - Günlük soru kayıtların.
@@ -40,11 +38,14 @@ Uygulamadan sildiğinde telefonundaki kayıtlar da (kart ilerlemesi, kart çalı
 
 Hesap silindikten sonra çalışma verilerini ve hesap bilgilerini saklamayız. Yalnızca şunlar kalabilir:
 
-- **Silme isteği yazışması:** silme isteğini e-postayla gönderdiysen bu yazışma, isteğin yerine getirildiğini gösterebilmek için saklanabilir.
+- **Silinen hesap kaydı:** yalnız hesabının kimlik numarası (rastgele bir numara) ve silinme tarihi, yedekten dönülürse hesabını yeniden silebilmek için **en fazla 35 gün** tutulur, sonra silinir. Adın ve e-posta adresin bu kayıtta yoktur.
+- **Destek yazışmaları:** bize e-postayla yazdıysan (silme isteği dahil) bu yazışma Gmail'de (Google) tutulur ve **en fazla 1 yıl** saklanır, sonra silinir. Silme isteği yazışması, isteğin yerine getirildiğini gösterebilmek için saklanır.
 - **Giriş hizmetinin güvenlik kayıtları:** giriş hizmeti (Supabase) girişlerde IP adresi, cihaz bilgisi ve işlem zamanını içeren güvenlik kayıtları tutar. Bu kayıtlar sağlayıcının kendi saklama süresi boyunca kalabilir ve sonra silinir.
-- **Telefondaki küçük kayıtlar:** geçiş reklamlarının sayacı (bugün kaç kez ve en son ne zaman gösterildiği) bütün telefon için tek kayıttır, hesap ya da kimlik bilgisi içermez ve telefonda kalır. Silinen hesabın o günkü ek yeni kart hakkı kaydı da telefonda kalabilir; ertesi gün geçersiz olur ve telefona bir sonraki ek hak yazılırken silinir. İkisi de uygulama kaldırılınca silinir.
+- **Giriş kodu e-postalarının gönderim kayıtları:** giriş kodunu gönderen e-posta hizmeti (Brevo), her e-posta için alıcı adresini, e-postanın konusunu, gönderim zamanını ve teslim durumunu kaydeder. Hesap silinince bu kayıtlar hemen silinmez; en fazla 1 ay daha kalır ve sonra kendiliğinden silinir.
+- **Telefondaki küçük kayıtlar:** geçiş reklamlarının sayacı (bugün kaç kez ve en son ne zaman gösterildiği) bütün telefon için tek kayıttır, hesap ya da kimlik bilgisi içermez ve telefonda kalır. Silinen hesabın o günkü ek yeni kart hakkı kaydı da telefonda kalabilir; ertesi gün geçersiz olur ve telefona bir sonraki ek hak yazılırken silinir. Bazı cihaz ayarları da telefonda kalır: kart oturumu uzunluğu, bildirim izninin ve hatırlatmanın sorulup sorulmadığı, reklam ayarlarının kopyası (ör. günlük yeni kart sınırı; sana ait bilgi içermez) ve gösterildiyse Google'ın onay formuna verdiğin cevap. Hepsi uygulama kaldırılınca silinir.
+- **Hata kayıtları:** uygulamada bir hata olduğunda hata takip hizmetine (Sentry) giden kayıtlar hesap kimliğini (rastgele bir numara) içerir; adın ve e-posta adresin bu kayıtlarda yoktur. Hesap silinince bu kayıtlar hemen silinmez; oluşturuldukları günden en fazla 90 gün sonra kendiliğinden silinir.
 - **Reklam verileri:** reklam gösterilirken Google'a giden veriler (reklam kimliği, IP adresi, cihaz bilgileri) bizde değil, Google'dadır ve Google'ın kendi saklama kurallarına tabidir. Telefonunun reklam kimliğini Android ayarlarından sıfırlayabilir veya silebilirsin.
-- **Yedekler:** sunucu sağlayıcımızın otomatik veritabanı yedekleri varsa silinen veriler bu yedeklerde **en fazla 7 gün** daha kalabilir; bu süre sonunda yedekler kendiliğinden silinir. Yedekler yalnızca bir arıza hâlinde sistemi kurtarmak için kullanılır.
+- **Yedekler:** veritabanının yedeğini düzenli olarak alırız. Silinen veriler bu yedeklerde **en fazla 35 gün** daha kalabilir; süresi dolan yedekleri sileriz. Yedekler geliştiricide, erişimi sınırlı biçimde tutulur ve yalnız bir arıza hâlinde sistemi kurtarmak için kullanılır. Yedekten dönülürse silinmiş hesaplar yeniden silinir.
 
 ## İletişim
 

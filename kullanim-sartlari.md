@@ -1,10 +1,8 @@
 # Çözio Kullanım Şartları
 
-> Bu metin bir taslaktır ve hukuki inceleme yerine geçmez.
->
-> Yürürlük tarihi: 13 Aralık 2026
+> Yürürlük tarihi: 25 Aralık 2026
 
-Çözio: KPSS Soru & Takip uygulamasını ("Çözio", "uygulama") kullanarak bu şartları kabul etmiş olursun.
+Çözio: KPSS Hap Bilgi & Takip uygulamasını ("Çözio", "uygulama") kullanarak bu şartları kabul etmiş olursun.
 
 ## 1. Hizmet
 
@@ -14,8 +12,9 @@ Uygulama ÖSYM ile bağlantılı değildir ve ÖSYM'nin resmî bir ürünü değ
 
 ## 2. Hesap
 
-- Uygulamayı kullanmak için bir hesap açman gerekir. Hesabını e-posta ve şifreyle ya da Google hesabınla açabilirsin.
-- Hesabının güvenliğinden ve şifreni kimseyle paylaşmamaktan sen sorumlusun.
+- Çözio 18 yaş ve üzeri kullanıcılar içindir.
+- Uygulamayı kullanmak için bir hesap açman gerekir. Hesabını e-posta adresine gelen giriş koduyla ya da Google hesabınla açabilirsin.
+- Hesabının ve e-posta hesabının güvenliğinden, giriş kodunu ve varsa şifreni kimseyle paylaşmamaktan sen sorumlusun.
 - Hesabını istediğin an uygulamadan silebilirsin: **Profil › Ayarlar › Hesabı sil.**
 
 ## 3. Tahmini puan ve içerik

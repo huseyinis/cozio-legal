@@ -1,10 +1,8 @@
 # Çözio KVKK Aydınlatma Metni
 
-> Bu metin bir taslaktır ve hukuki inceleme yerine geçmez.
->
-> Yürürlük tarihi: 14 Aralık 2026
+> Yürürlük tarihi: 25 Aralık 2026
 
-Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. maddesi uyarınca, Çözio: KPSS Soru & Takip uygulamasını ("Çözio") kullananları bilgilendirmek için hazırlanmıştır.
+Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. maddesi uyarınca, Çözio: KPSS Hap Bilgi & Takip uygulamasını ("Çözio") kullananları bilgilendirmek için hazırlanmıştır.
 
 ## 1. Veri sorumlusu
 
@@ -16,16 +14,17 @@ Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. ma
 | Kategori | Veriler |
 |---|---|
 | Kimlik | Ad, Google hesap kimliği ve profil fotoğrafının bağlantısı (yalnız Google ile girişte; fotoğrafın kendisi alınmaz) |
-| İletişim | E-posta adresi ve doğrulanmış olduğu bilgisi |
-| İşlem güvenliği | Şifrenin geri çözülemeyen özeti (hash), oturum bilgileri; giriş ve güvenlik kayıtlarında IP adresi, cihaz ve uygulama bilgisi (user agent), işlemin zamanı ve türü; hesabın oluşturulma ve son giriş zamanları |
+| İletişim | E-posta adresi ve doğrulanmış olduğu bilgisi; e-postayla yazılırsa destek yazışmaları (e-posta adresi, mesaj ve cevap) |
+| İşlem güvenliği | Giriş kodunu içeren e-posta ve gönderim kaydı (alıcı adresi, e-postanın konusu, gönderim zamanı, teslim durumu); hesap şifreyle açıldıysa şifrenin geri çözülemeyen özeti (hash); oturum bilgileri; giriş ve güvenlik kayıtlarında IP adresi, cihaz ve uygulama bilgisi (user agent), işlemin zamanı ve türü; hesabın oluşturulma ve son giriş zamanları |
 | Uygulama kullanımı | KPSS sınav tarihi, konu durumları, günlük soru sayıları, deneme sonuçları ve tahmini puanlar, bilgi kartı ilerlemesi ve günlük kart çalışma özeti, günlük hedef, fidan ve seri durumu, hatırlatma ayarı |
+| Hata kayıtları | Hatanın türü, mesajı ve koddaki yeri; hatadan önceki son adımlar (dokunulan öğelerin bileşen adı, sunucu isteklerinin sorgusuz adresi ve sonucu, uygulamanın öne ya da arka plana geçmesi gibi telefon olayları); telefon modeli, Android ve uygulama sürümü, teknik cihaz bilgileri, dil ve saat dilimi; uygulamanın açılıp kapanma ve çökme bilgisi; hesap kimliği (rastgele numara). Ad, e-posta ve IP adresi saklanmaz |
 | Reklam | Reklam kimliği (Android advertising ID) ve uygulama kümesi kimliği (app set ID), IP adresi ve buna dayalı kaba (şehir düzeyinde) konum, cihaz ve uygulama bilgileri, reklam etkileşimleri (gösterim, dokunma, video izleme), tanılama bilgileri; telefonda tutulan reklam tercihi (izin verildi/verilmedi ve zamanı) |
 
 Özel nitelikli kişisel veri (sağlık, din, biyometrik vb.) işlenmez.
 
 ## 3. İşleme amaçları
 
-- Hesabın oluşturulması ve girişin sağlanması.
+- Hesabın oluşturulması, giriş kodunun e-postayla gönderilmesi ve girişin sağlanması.
 - Çalışma kayıtlarının saklanması ve farklı cihazlarda gösterilmesi.
 - İlerleme, net, tahmini puan, seri ve fidan hesaplarının yapılması; günlük kart çalışma özetinden çalışma istatistikleri ve önerileri hazırlanması.
 - Kullanıcının isteğiyle günlük hatırlatma gösterilmesi.
@@ -43,19 +42,21 @@ Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. ma
 
 ## 5. Toplama yöntemi
 
-Veriler, uygulamaya girdiğin bilgilerden ve uygulamayı kullanırken otomatik olarak, elektronik ortamda toplanır. Google ile girişte ad, e-posta, Google hesap kimliği ve profil fotoğrafının bağlantısı Google'dan alınır. Giriş ve güvenlik kayıtlarını giriş hizmeti (Supabase) otomatik olarak tutar. Reklam verileri, uygulamaya eklenen Google Mobile Ads SDK ile reklam gösterilirken otomatik olarak toplanır ve doğrudan Google'a gönderilir; veri sorumlusunun sunucularına gelmez.
+Veriler, uygulamaya girdiğin bilgilerden ve uygulamayı kullanırken otomatik olarak, elektronik ortamda toplanır. Google ile girişte ad, e-posta, Google hesap kimliği ve profil fotoğrafının bağlantısı Google'dan alınır. Giriş ve güvenlik kayıtlarını giriş hizmeti (Supabase) otomatik olarak tutar. Giriş kodu e-postaları e-posta gönderim hizmeti Brevo üzerinden gönderilir; gönderim kayıtlarını (alıcı adresi, e-postanın konusu, gönderim zamanı ve teslim durumu) Brevo otomatik olarak tutar. Brevo, e-postaların açılıp açılmadığını ölçmek için e-postaya görünmez bir görsel ekler. Açılma kaydında e-posta adresi yer almaz (anonimleştirilir). Destek yazışmaları, veri sorumlusuna e-postayla yazdığında alınır. Hata kayıtları, uygulamada bir hata olduğunda ya da uygulama çöktüğünde otomatik olarak oluşur; e-posta adresleri, giriş anahtarları ve istek içerikleri telefonda silindikten sonra hata takip hizmetine (Sentry) gönderilir. Reklam verileri, uygulamaya eklenen Google Mobile Ads SDK ile reklam gösterilirken otomatik olarak toplanır ve doğrudan Google'a gönderilir; veri sorumlusunun sunucularına gelmez.
 
 ## 6. Aktarım ve yurt dışına aktarım
 
 - Veriler Supabase hizmetinin AB'deki (İrlanda, `eu-west-1`) sunucularında barındırılır. Bu, KVKK m.9 kapsamında yurt dışına aktarımdır ve barındırma hizmetinin sunulması için yapılır.
+- Giriş kodu e-postaları: E-posta adresi, giriş kodunu içeren e-posta ve gönderim kayıtları, e-postanın gönderilmesi için Brevo'ya (Brevo SAS; Paris, Fransa) aktarılır. Brevo bu verileri veri sorumlusu adına, veri işleyen olarak işler ve OVH'nin Fransa'daki ve Google Cloud'un Belçika'daki sunucularında barındırır. Brevo'nun hizmet sağlayıcısı Cloudflare (ABD şirketi) verileri ABD'deki ya da AB'deki sunucularında işleyebilir; Brevo'nun Hindistan ve ABD'deki grup şirketleri de destek ve bakım için Fransa ve Belçika'daki sunuculardaki verileri işleyebilir. Bu, KVKK m.9 kapsamında yurt dışına aktarımdır.
 - Google ile giriş seçilirse giriş işlemi için Google ile veri alışverişi olur.
-- Hata takibi: Bu bölüm ilgili özellik eklendiğinde doldurulacaktır.
+- Destek yazışmaları: E-postayla yapılan yazışmalar Google'ın e-posta hizmeti Gmail'de tutulur.
+- Hata takibi: Hata kayıtları (bölüm 2), hataların giderilmesi için Sentry'ye (Functional Software, Inc.; ABD merkezli) aktarılır ve Sentry'nin AB'deki (Almanya, Frankfurt) veri bölgesinde barındırılır. Bu, KVKK m.9 kapsamında yurt dışına aktarımdır.
 - Reklamlar: Reklamları Google AdMob (Google) gösterir. Reklam verileri (bölüm 2) Google'a ve onun yurt dışındaki sunucularına aktarılır. **Kişiselleştirilmiş reklama izin verilse de verilmese de** Google, reklam gösterebilmek için IP adresini ve cihaz bilgilerini işler: kaba konuma göre reklam seçmek, geçersiz trafiği ve dolandırıcılığı önlemek için. İzin verilmezse reklam kimliği, kişiye özel reklam seçmek için kullanılmaz; sıklık sınırı ve toplu reklam raporları için kullanılır. İzin verilirse Google reklam kimliğini ilgi alanlarına göre reklam seçmek için de kullanabilir. Google'ın kendi işlemesi için Google'ın gizlilik politikası geçerlidir: [policies.google.com/privacy](https://policies.google.com/privacy).
 - Bunların dışında kişisel veriler üçüncü kişilere satılmaz veya aktarılmaz; yalnız kanunen yetkili kurumların talebi hâlinde paylaşılabilir.
 
 ## 7. Saklama süresi
 
-Veriler hesap açık olduğu sürece saklanır. Google'ın reklam için işlediği verilerin saklama süresini Google belirler. Telefondaki reklam tercihi, hesabını silene ya da uygulamayı kaldırana kadar telefonda kalır. Hesap silindiğinde sunucudaki veriler ve hesap silinir. Giriş hizmetinin güvenlik kayıtları sağlayıcının kendi saklama süresi boyunca kalabilir; e-postayla gelen silme isteği yazışması, isteğin yerine getirildiğini gösterebilmek için saklanabilir. Ayrıntılar: [Hesap silme](hesap-silme.md).
+Veriler hesap açık olduğu sürece saklanır. Hata kayıtları en fazla 90 gün saklanır ve sonra kendiliğinden silinir. Giriş kodu e-postalarının gönderim kayıtları Brevo'da en fazla 1 ay saklanır ve sonra kendiliğinden silinir; e-postanın içeriğinin bir kopyası (önizleme) saklanmaz. Google'ın reklam için işlediği verilerin saklama süresini Google belirler. Telefondaki reklam tercihi, hesabını silene ya da uygulamayı kaldırana kadar telefonda kalır. Hesap silindiğinde sunucudaki veriler ve hesap silinir. Silinen veriler veritabanı yedeklerinde en fazla 35 gün daha kalabilir; yedekler geliştiricide (veri sorumlusunda), erişimi sınırlı biçimde tutulur ve yalnız bir arıza hâlinde kullanılır; yedekten dönülürse silinmiş hesaplar yeniden silinir. Bunun için, hesap silindiğinde yalnız hesabın kimlik numarası (rastgele bir numara) ve silinme tarihi en fazla 35 gün tutulur, sonra silinir. Giriş hizmetinin güvenlik kayıtları sağlayıcının kendi saklama süresi boyunca kalabilir. Destek yazışmaları en fazla 1 yıl saklanır, sonra silinir; silme isteği yazışması, isteğin yerine getirildiğini gösterebilmek için saklanır. Ayrıntılar: [Hesap silme](hesap-silme.md).
 
 ## 8. KVKK m.11 kapsamındaki hakların
 
