@@ -1,6 +1,6 @@
 # Çözio: Hesap ve Veri Silme
 
-> Yürürlük tarihi: 25 Aralık 2026
+> Yürürlük tarihi: 26 Aralık 2026
 
 Bu sayfa, **Çözio: KPSS Hap Bilgi & Takip** uygulamasındaki hesabını ve verilerini nasıl silebileceğini anlatır. Uygulamanın geliştiricisi ve veri sorumlusu: Hasan İŞ.
 
@@ -45,7 +45,7 @@ Hesap silindikten sonra çalışma verilerini ve hesap bilgilerini saklamayız. 
 - **Telefondaki küçük kayıtlar:** geçiş reklamlarının sayacı (bugün kaç kez ve en son ne zaman gösterildiği) bütün telefon için tek kayıttır, hesap ya da kimlik bilgisi içermez ve telefonda kalır. Silinen hesabın o günkü ek yeni kart hakkı kaydı da telefonda kalabilir; ertesi gün geçersiz olur ve telefona bir sonraki ek hak yazılırken silinir. Bazı cihaz ayarları da telefonda kalır: kart oturumu uzunluğu, bildirim izninin ve hatırlatmanın sorulup sorulmadığı, reklam ayarlarının kopyası (ör. günlük yeni kart sınırı; sana ait bilgi içermez) ve gösterildiyse Google'ın onay formuna verdiğin cevap. Hepsi uygulama kaldırılınca silinir.
 - **Hata kayıtları:** uygulamada bir hata olduğunda hata takip hizmetine (Sentry) giden kayıtlar hesap kimliğini (rastgele bir numara) içerir; adın ve e-posta adresin bu kayıtlarda yoktur. Hesap silinince bu kayıtlar hemen silinmez; oluşturuldukları günden en fazla 90 gün sonra kendiliğinden silinir.
 - **Reklam verileri:** reklam gösterilirken Google'a giden veriler (reklam kimliği, IP adresi, cihaz bilgileri) bizde değil, Google'dadır ve Google'ın kendi saklama kurallarına tabidir. Telefonunun reklam kimliğini Android ayarlarından sıfırlayabilir veya silebilirsin.
-- **Yedekler:** veritabanının yedeğini düzenli olarak alırız. Silinen veriler bu yedeklerde **en fazla 35 gün** daha kalabilir; süresi dolan yedekleri sileriz. Yedekler geliştiricide, erişimi sınırlı biçimde tutulur ve yalnız bir arıza hâlinde sistemi kurtarmak için kullanılır. Yedekten dönülürse silinmiş hesaplar yeniden silinir.
+- **Yedekler:** veritabanının yedeğini düzenli olarak alırız. Silinen veriler bu yedeklerde **en fazla 35 gün** daha kalabilir; süresi dolan yedekleri sileriz. Yedekler geliştiricide, erişimi sınırlı biçimde tutulur ve yalnız bir arıza hâlinde sistemi kurtarmak için kullanılır. Yedekten dönülürse silinmiş hesaplar, silinen hesap kaydına göre yeniden silinir. Veritabanı tamamen kaybolursa son yedekten sonra silinen hesaplar bu kayıtta olmayabilir; hesabının geri geldiğini görürsen bize yaz, yeniden sileriz.
 
 ## İletişim
 

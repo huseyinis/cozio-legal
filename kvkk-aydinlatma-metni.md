@@ -1,6 +1,6 @@
 # Çözio KVKK Aydınlatma Metni
 
-> Yürürlük tarihi: 25 Aralık 2026
+> Yürürlük tarihi: 26 Aralık 2026
 
 Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. maddesi uyarınca, Çözio: KPSS Hap Bilgi & Takip uygulamasını ("Çözio") kullananları bilgilendirmek için hazırlanmıştır.
 
@@ -56,7 +56,7 @@ Veriler, uygulamaya girdiğin bilgilerden ve uygulamayı kullanırken otomatik o
 
 ## 7. Saklama süresi
 
-Veriler hesap açık olduğu sürece saklanır. Hata kayıtları en fazla 90 gün saklanır ve sonra kendiliğinden silinir. Giriş kodu e-postalarının gönderim kayıtları Brevo'da en fazla 1 ay saklanır ve sonra kendiliğinden silinir; e-postanın içeriğinin bir kopyası (önizleme) saklanmaz. Google'ın reklam için işlediği verilerin saklama süresini Google belirler. Telefondaki reklam tercihi, hesabını silene ya da uygulamayı kaldırana kadar telefonda kalır. Hesap silindiğinde sunucudaki veriler ve hesap silinir. Silinen veriler veritabanı yedeklerinde en fazla 35 gün daha kalabilir; yedekler geliştiricide (veri sorumlusunda), erişimi sınırlı biçimde tutulur ve yalnız bir arıza hâlinde kullanılır; yedekten dönülürse silinmiş hesaplar yeniden silinir. Bunun için, hesap silindiğinde yalnız hesabın kimlik numarası (rastgele bir numara) ve silinme tarihi en fazla 35 gün tutulur, sonra silinir. Giriş hizmetinin güvenlik kayıtları sağlayıcının kendi saklama süresi boyunca kalabilir. Destek yazışmaları en fazla 1 yıl saklanır, sonra silinir; silme isteği yazışması, isteğin yerine getirildiğini gösterebilmek için saklanır. Ayrıntılar: [Hesap silme](hesap-silme.md).
+Veriler hesap açık olduğu sürece saklanır. Hata kayıtları en fazla 90 gün saklanır ve sonra kendiliğinden silinir. Giriş kodu e-postalarının gönderim kayıtları Brevo'da en fazla 1 ay saklanır ve sonra kendiliğinden silinir; e-postanın içeriğinin bir kopyası (önizleme) saklanmaz. Google'ın reklam için işlediği verilerin saklama süresini Google belirler. Telefondaki reklam tercihi, hesabını silene ya da uygulamayı kaldırana kadar telefonda kalır. Hesap silindiğinde sunucudaki veriler ve hesap silinir. Silinen veriler veritabanı yedeklerinde en fazla 35 gün daha kalabilir; yedekler geliştiricide (veri sorumlusunda), erişimi sınırlı biçimde tutulur ve yalnız bir arıza hâlinde kullanılır; yedekten dönülürse silinmiş hesaplar yeniden silinir. Bunun için, hesap silindiğinde yalnız hesabın kimlik numarası (rastgele bir numara) ve silinme tarihi en fazla 35 gün tutulur, sonra silinir. Veritabanı tamamen kaybolursa son yedekten sonra silinen hesaplar bu kayıtta olmayabilir; hesabının geri geldiğini görürsen bize yaz, yeniden sileriz. Giriş hizmetinin güvenlik kayıtları sağlayıcının kendi saklama süresi boyunca kalabilir. Destek yazışmaları en fazla 1 yıl saklanır, sonra silinir; silme isteği yazışması, isteğin yerine getirildiğini gösterebilmek için saklanır. Ayrıntılar: [Hesap silme](hesap-silme.md).
 
 ## 8. KVKK m.11 kapsamındaki hakların
 

@@ -1,6 +1,6 @@
 # Çözio Gizlilik Politikası
 
-> Yürürlük tarihi: 25 Aralık 2026
+> Yürürlük tarihi: 26 Aralık 2026
 
 Bu politika, Çözio: KPSS Hap Bilgi & Takip uygulamasının ("Çözio", "uygulama") hangi verileri topladığını, neden kullandığını ve nerede sakladığını anlatır.
 
@@ -102,7 +102,7 @@ Verilerini satmayız ve senin hakkında reklam profili çıkarmayız. Kişiselle
 - Hesabını uygulamadan istediğin an silebilirsin: **Profil › Ayarlar › Hesabı sil.** Sunucudaki bütün verilerin ve hesabın silinir; telefonundaki kayıtlar da temizlenir.
 - Uygulamaya giremiyorsan silme isteğini, hesabındaki e-posta adresinden [cozio.destek@gmail.com](mailto:cozio.destek@gmail.com) adresine yazabilirsin.
 - Silinen veriler veritabanı yedeklerinde en fazla 35 gün daha kalabilir. Yedekler geliştiricide, erişimi sınırlı biçimde tutulur ve yalnız bir arıza hâlinde kullanılır; yedekten dönülürse silinmiş hesaplar yeniden silinir.
-- Bunu yapabilmek için, hesabın silinince yalnız hesabının kimlik numarası (rastgele bir numara) ve silinme tarihi en fazla 35 gün tutulur, sonra silinir.
+- Bunu yapabilmek için, hesabın silinince yalnız hesabının kimlik numarası (rastgele bir numara) ve silinme tarihi en fazla 35 gün tutulur, sonra silinir. Veritabanı tamamen kaybolursa son yedekten sonra silinen hesaplar bu kayıtta olmayabilir; hesabının geri geldiğini görürsen bize yaz, yeniden sileriz.
 - Ayrıntılar: [Hesap silme](hesap-silme.md).
 
 ## 6. Güvenlik
